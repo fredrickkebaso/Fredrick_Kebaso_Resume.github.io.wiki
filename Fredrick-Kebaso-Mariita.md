@@ -10,15 +10,19 @@
  
 **Email:** fredrickkebaso@gmail.com | fmariita@icipe.org  
 
-**Networking:** [GitHub](https://github.com/fredrickkebaso) | [LinkedIn](https://www.linkedin.com/in/fredrickkebaso-bioinformatician/) | [Twitter](https://twitter.com/fredrickkebaso)
+**Networking:** [GitHub](https://github.com/fredrickkebaso)   |   [LinkedIn](https://www.linkedin.com/in/fredrickkebaso-bioinformatician/)   |  [Twitter](https://twitter.com/fredrickkebaso)
 
 ## Career Objective
 
 To develop expertise in Bioinformatics, Machine learning and Deep learning in biological data analysis and become a renowned biological Data analyst, Research Leader and Trainer in the field of Computational Biology. I hope to join a team of translational researchers in Africa who work to generate research evidence that informs policy in critical sectors, particularly genomics.
 
 ## Work Experience 
-**Molecular Bioinformatics Intern**  
-**International Centre of Insect Physiology and Ecology (ICIPE)**  
+
+**Molecular Bioinformatics Intern** - International Centre of Insect Physiology and Ecology (ICIPE)
+
+**Accomplishments** 
+- Build an RNA-Seq analysis pipeline. Published on this [repository](https://github.com/mbbu/RNA-Seq-mini-project)
+ 
 **October 2020 to February 2021**  
 
 Worked under the Molecular Biology and Bioinformatics Unit to build an RNASeq analysis pipeline. Here I gained Nextflow workflow development language skills, refined programming skills in Python and R Analysis and learnt project management and organisation using Git Hub. 
