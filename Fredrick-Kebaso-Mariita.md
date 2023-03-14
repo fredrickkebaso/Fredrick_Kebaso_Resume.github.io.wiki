@@ -130,29 +130,32 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 
 ## Organizational Membership 
 
-- **Bioinformatics Hub of Kenya - Member:** A vivacious, well-coordinated and enthusiastic hub that networks Bioinformaticians in East Africa through training and collaborations. 
+- **Bioinformatics Hub of Kenya Initiative (BHKI)** - A vivacious, well-coordinated and enthusiastic hub that networks Bioinformaticians in East Africa through training and collaborations. 
 
 ## Relevant Skills 
 
 ### Programming Skills
-- Python programming 
-- Linux OS skills
-- R programming skills 
+
+  - Python programming 
+  - Linux OS skills
+  - R programming skills 
 
 ### Bioinformatics skills
-- De novo Genome Assembly
-- Metagenomics data analysis
-- NGS Technologies 
-- RNASeq Analysis skills 
-- Variant Calling 
-- Deep learning and Machine learning for proteins.
+
+  - De novo Genome Assembly
+  - Metagenomics data analysis
+  - NGS Technologies 
+  - RNASeq Analysis skills 
+  - Variant Calling 
+  - Deep learning and Machine learning for proteins.
 
 ### Machine learning and Deep learning skills
-- Feature selection
-- Supervised learning
-- Neural networks
-- Support vector machines
-- Decision trees (Using Matlab to implement classification and clustering)
-- Deep learning for proteins
+
+  - Feature selection
+  - Supervised learning
+  - Neural networks
+  - Support vector machines
+  - Decision trees (Using Matlab to implement classification and clustering)
+  - Deep learning for proteins
 
 
