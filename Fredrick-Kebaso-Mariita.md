@@ -34,11 +34,11 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 - Nextflow
 
 ## Relevant Workshops 
-- **Omicscodeathon - Push-Pull technology project**  
-    16th Aug to 10th October  
 
-    Worked with metagenomics data from the soil. Elucidated the effects of the push-pull technology on the soil microbiome using whole genome shotgun metagenomics datasets with SqueezeMeta pipeline.
-
+ - **16th August to 10th October** - **ASBCB Omics Codeathon - October 2022** - **Push-Pull technology project**  
+     
+      Worked with metagenomics data from the soil. Elucidated the effects of the push-pull technology on the soil microbiome using whole 
+      genome shotgun metagenomics datasets with the SqueezeMeta pipeline. The project has been published at the [ASBCB Omics Codeathon - October 2022](https://datascience.nih.gov/news/asbcb-omics-codeathon-october-2022) website.
 - **Biological Data Science Summer Workshop**  
     8th Aug to 19th Aug 2022  
 
