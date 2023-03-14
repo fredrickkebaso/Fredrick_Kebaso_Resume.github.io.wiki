@@ -93,23 +93,40 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 
 - **October 2021 to present** - **Masters of Bioinformatics** - **Pwani University**, Kenya.
 
-    Currently Working on **De novo genome assembly and chemosensory gene annotation for three *Hippoboscus* species**: *H.Variegata, 
-    H.longipennis* and *H.camelii*,** for my thesis.
+    Currently Working on **De novo genome assembly and chemosensory gene annotation for three *Hippoboscus* species**: ***H.Variegata, 
+    H.longipennis*** and ***H.camelii*** for my thesis.
 
 - **4th Jan 2022 to 26 Apr 2022** - **Programming Essentials in Python at Cisco Academy** - **Kenyatta University**, Kenya. 
+     
+    **Attained :** Distinction 
+     
+     Trained in python programming language and Linux Operating System.
+
+- **May to Dec 2018:** - **Computer networking course (CCNA 1 & 2)** - **Cisco Academy** - **Kenyatta university**, Kenya
+ 
+    **Attained :** Distinction 
+
+    Gained basic networking skills, routing and switching and troubleshooting computer networks. 
+
+- **Jan to Aug 2018:** - **Certificate in Growing Leaders Programme** - **Kenyatta University**, Kenya
+     
+    **Attained :** Distinction 
+
+- **2014 to 2018:** - **Bachelor’s Degree in Molecular and Cellular Biology** - **Kenyatta University**, Kenya. 
+
+    **Attained:** Second class Upper Division
+    
+     **Cumulative Points Average:** 69.06
+
+    Acquired skills across, Biochemistry, Cellular Biology and Genetics.
+
+- **2010 to 2013:** - **Kenya Certificate of Secondary Education (KCSE)** - **Mirogi Boys' High School**, Kenya. 
    
-    Trained in python programming language and Linux Operating System.
+     **Attained :**  B+ - 71 Points. 
 
-- **May-Dec 2018:** Computer networking course (CCNA 1 & 2) Kenyatta university. Gained basic networking skills, routing and switching and troubleshooting computer networks. 
-
-- **Jan to Aug 2018:** Certificate in Growing Leaders Programme at Kenyatta University. Attained, Distinction 
-
-- **2014 to 2018:** Bachelor’s Degree in Molecular and Cellular Biology at Kenyatta University. Attained Second class Upper Division with Cumulative Points Average of 69.06. Acquired skills across, Biochemistry, Cellular Biology and Genetics.
-
-- **2010 to 2013:** Kenya Certificate of Secondary Education at Mirogi Boys' High School. Attained B+ of 71 POINTS. 
-
-- **2000 to 2009:** Kenya Certificate of Primary Education at Nyaramba Primary School. Attained B Plain of 324 Marks 
-
+- **2000 to 2009:** - **Kenya Certificate of Primary Education (KCPE)** - **Nyaramba Primary School**, Kenya.
+   
+     **Attained:**  B Plain of 324 Marks 
 
 ## Organizational Membership 
 
