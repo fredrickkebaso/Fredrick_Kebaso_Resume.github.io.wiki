@@ -1,17 +1,14 @@
 
-
 ![](https://avatars.githubusercontent.com/u/60787991?s=400&u=2989abec7f4ecd9fe511529f2c1f5a782431ab34&v=4)
 
 
+**Bioinformatics** | **Machine learning** | **Deep learning**
 
-
- Bioinformatics | Machine learning | Deep learning
-
-# Fredrick Kebaso Mariita
+## Address
 
 **Mobile:** +254 701718080  
-**Email:** fredrickkebaso@gmail.com / fmariita@icipe.org  
-**Platform:** [GitHub](https://github.com/Fredrick-Mariita)
+**Email:** fredrickkebaso@gmail.com | fmariita@icipe.org  
+**Networking:** [GitHub](https://github.com/Fredrick-Mariita) |[LinkedIn](www.linkedin.com/in/fredrickkebaso-bio)
 
 ## Career Objective
 To develop expertise in machine learning and deep learning and its application to genomics data analysis and become a renowned biological Data analyst, Research Leader and Trainer in the field of Computational Biology. I hope to join a team of translational researchers in Africa who work to generate research evidence that informs policy in critical sectors, particularly genomics.
