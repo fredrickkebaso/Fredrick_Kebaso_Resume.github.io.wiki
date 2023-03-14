@@ -89,4 +89,53 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
      - Chip Seq 
      - General Bioinformatics algorithms and Technologies such as Illumina, PacBio and Nanopore sequencing platforms.
 
+## Academics 
+
+- **October 2021 to present** - **Masters of Bioinformatics** - **Pwani University**, Kenya.
+
+    Currently Working on **De novo genome assembly and chemosensory gene annotation for three *Hippoboscus* species**: *H.Variegata, 
+    H.longipennis* and *H.camelii*,** for my thesis.
+
+- **4th Jan 2022 to 26 Apr 2022** - **Programming Essentials in Python at Cisco Academy** - **Kenyatta University**, Kenya. 
+   
+    Trained in python programming language and Linux Operating System.
+
+- **May-Dec 2018:** Computer networking course (CCNA 1 & 2) Kenyatta university. Gained basic networking skills, routing and switching and troubleshooting computer networks. 
+
+- **Jan to Aug 2018:** Certificate in Growing Leaders Programme at Kenyatta University. Attained, Distinction 
+
+- **2014 to 2018:** Bachelor’s Degree in Molecular and Cellular Biology at Kenyatta University. Attained Second class Upper Division with Cumulative Points Average of 69.06. Acquired skills across, Biochemistry, Cellular Biology and Genetics.
+
+- **2010 to 2013:** Kenya Certificate of Secondary Education at Mirogi Boys' High School. Attained B+ of 71 POINTS. 
+
+- **2000 to 2009:** Kenya Certificate of Primary Education at Nyaramba Primary School. Attained B Plain of 324 Marks 
+
+
+## Organizational Membership 
+
+- **Bioinformatics Hub of Kenya - Member:** A vivacious, well-coordinated and enthusiastic hub that networks Bioinformaticians in East Africa through training and collaborations. 
+
+## Relevant Skills 
+
+### Programming Skills
+- Python programming 
+- Linux OS skills
+- R programming skills 
+
+### Bioinformatics skills
+- De novo Genome Assembly
+- Metagenomics data analysis
+- NGS Technologies 
+- RNASeq Analysis skills 
+- Variant Calling 
+- Deep learning and Machine learning for proteins.
+
+### Machine learning and Deep learning skills
+- Feature selection
+- Supervised learning
+- Neural networks
+- Support vector machines
+- Decision trees (Using Matlab to implement classification and clustering)
+- Deep learning for proteins
+
 
