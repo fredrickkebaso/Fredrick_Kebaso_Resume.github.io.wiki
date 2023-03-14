@@ -20,8 +20,8 @@ To develop expertise in Bioinformatics, Machine learning and Deep learning in bi
 
 **Molecular Bioinformatics Intern** - International Centre of Insect Physiology and Ecology (ICIPE)
 
-**Accomplishments** 
-- Build an RNA-Seq analysis pipeline. Published on this [repository](https://github.com/mbbu/RNA-Seq-mini-project)
+    **Accomplishments** 
+        - Build an RNA-Seq analysis pipeline. Published on this [repository](https://github.com/mbbu/RNA-Seq-mini-project)
  
 **October 2020 to February 2021**  
 
