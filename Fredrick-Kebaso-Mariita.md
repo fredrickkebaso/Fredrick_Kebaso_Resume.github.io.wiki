@@ -158,4 +158,8 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
    - Decision trees (Using Matlab to implement classification and clustering)
    - Deep learning for proteins
 
+### Referees
+   
+   Available on request through: 
 
+  **Email:** fredrickkebaso@gmail.com | fmariita@icipe.org  
