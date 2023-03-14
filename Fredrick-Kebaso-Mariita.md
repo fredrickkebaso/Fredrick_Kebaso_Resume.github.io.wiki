@@ -18,14 +18,20 @@ To develop expertise in Bioinformatics, Machine learning and Deep learning in bi
 
 ## Work Experience 
 
-**Molecular Bioinformatics Intern** - International Centre of Insect Physiology and Ecology (ICIPE)
+**October 2020 to February 2021** - **Bioinformatics Internee** - **International Centre of Insect Physiology and Ecology (ICIPE)**
 
-    **Accomplishments** 
-        - Build an RNA-Seq analysis pipeline. Published on this [repository](https://github.com/mbbu/RNA-Seq-mini-project)
- 
-**October 2020 to February 2021**  
+Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq analysis pipeline. Here I gained Nextflow workflow development language skills, refined programming skills in Python and R Analysis and learnt project management and organisation using Git Hub. 
 
-Worked under the Molecular Biology and Bioinformatics Unit to build an RNASeq analysis pipeline. Here I gained Nextflow workflow development language skills, refined programming skills in Python and R Analysis and learnt project management and organisation using Git Hub. 
+**Accomplishments** 
+- Build an RNA-Seq analysis pipeline. Published on this [repository](https://github.com/mbbu/RNA-Seq-mini-project).
+
+**Skills gained**
+
+- Python Programming
+- Linux OS
+- GitHub
+- R analysis
+- Nextflow
 
 ## Relevant Workshops 
 - **Omicscodeathon - Push-Pull technology project**  
