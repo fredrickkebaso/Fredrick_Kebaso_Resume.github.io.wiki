@@ -8,7 +8,7 @@
 
 **Mobile:** +254 701718080  
 **Email:** fredrickkebaso@gmail.com | fmariita@icipe.org  
-**Networking:** [GitHub](https://github.com/Fredrick-Mariita) |[LinkedIn](www.linkedin.com/in/fredrickkebaso-bio)
+**Networking:** [GitHub](https://github.com/fredrickkebaso) |[LinkedIn](https://www.linkedin.com/in/fredrickkebaso-bioinformatician/)
 
 ## Career Objective
 To develop expertise in machine learning and deep learning and its application to genomics data analysis and become a renowned biological Data analyst, Research Leader and Trainer in the field of Computational Biology. I hope to join a team of translational researchers in Africa who work to generate research evidence that informs policy in critical sectors, particularly genomics.
