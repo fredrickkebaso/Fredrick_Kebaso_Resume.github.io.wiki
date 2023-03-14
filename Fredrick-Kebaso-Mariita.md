@@ -33,31 +33,48 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 - R analysis
 - Nextflow
 
-## Relevant Workshops 
+## Workshops 
 
- - **16th August to 10th October** - **ASBCB Omics Codeathon - October 2022** - **Push-Pull technology project**  
-     
-      Worked with metagenomics data from the soil. Elucidated the effects of the push-pull technology on the soil microbiome using whole 
-      genome shotgun metagenomics datasets with the SqueezeMeta pipeline. The project has been published at the [ASBCB Omics Codeathon - October 2022](https://datascience.nih.gov/news/asbcb-omics-codeathon-october-2022) website.
-- **Biological Data Science Summer Workshop**  
-    8th Aug to 19th Aug 2022  
+ - **16th August to 10th October** - **National Institutes of Health-ASBCB Omics Codeathon.**
+ 
+     **Project Title**: **Impact of Long-term Push-pull Technology** - Worked with metagenomics data from the soil. Elucidated the effects of the push-pull technology on the soil microbiome using whole genome shotgun metagenomics datasets with the SqueezeMeta pipeline. The project has been published at the [National Institutes of Health (NIH)](https://datascience.nih.gov/news/asbcb-omics-codeathon-october-2022) website.
 
-    Got introduced to the basics of classical machine learning theory that included: Feature selection, supervised learning, neural networks, support vector machines and decision trees; use of Matlab to implement classification and clustering. In deep learning, I learnt how to use deep machine learning to analyze protein sequence data. I also covered modern techniques in Machine learning.
+- **8th August to 19th August 2022** - **Biological Data Science Summer Workshop**  
 
-- **Research Data Management (RDM) by H3ABioNet**  
-    22nd to 25th June 2021  
+    Got introduced to the basics of classical machine learning theory and the application of deep learning to protein sequence analysis.
 
-    Trained on the principles and practices of RDM. These include data discovery and re-use, data documentation and organization, data standards and Ontology, data storage and security, repositories and policies, FAIR & reproducibility and best practices in developing an effective Data Management Plan. 
+   **Topics covered:**
 
-- **Spatial Genomic Data in R (Peer Bioinformatics Workshop)**  
-    16th to 18th December 2020  
+   - Feature selection
+   - supervised learning
+   - Neural networks
+   - support vector machine
+   - Decision trees
+   - Use of Matlab to implement classification and clustering. 
+   
 
-    Trained on Genomic Techniques, R mapping virulence and R graphics. Hosted by Prof. Steve Runo of Kenyatta University and Prof. Em Bellis of Arkansas State University. 
+- **22nd June 2021 to 25th June 2021** - **Research Data Management (RDM)** - **H3ABioNet**  
+    
+    Trained on the principles and practices of Research Data Management:
+    
+     **These included:**
 
-- **Genome Editing Technologies in Kenya by National Biosafety Authority**  
-    10th to 11th November 2020  
+     - Data discovery and re-use
+     - Data documentation and organization
+     - Data standards and Ontology
+     - Data storage and security repositories and policies
+     - FAIR Principles and reproducibility 
+     - Best practices in developing an effective Data Management Plan. 
 
-    Trained on ethical issues around the use and application of Genetically Modified Organisms (GMO). Provided a forum for engaging stakeholders on strengthening Biosafety Systems towards commercialization of GMO for economic development in Kenya.
+- **16th December 2020 to 18th December 2020** - **Spatial Genomic Data in R (Peer Bioinformatics Workshop)**  
+    
+    Trained on Genomic Techniques, R mapping virulence and R graphics. Hosted by Prof. Steve Runo of Kenyatta University and Prof. Em Bellis 
+    of Arkansas State University. 
+
+- **10th November to 11th November 2020** - **Genome Editing Technologies in Kenya by National Biosafety Authority**  
+    
+    Trained on ethical issues around the use and application of Genetically Modified Organisms (GMO). 
+    Provided a forum for engaging stakeholders on strengthening Biosafety Systems towards commercialization of GMOs for economic development in Kenya.
 
 ## Seminars 
 - **Next Generation Sequencing (NGS) Course by H3ABioNet**  
@@ -65,8 +82,4 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 
     The course enriched me with skills for NGS data analysis such as RNASeq, variant calling, Genome Assembly, Genome annotation, Chip Seq and General Bioinformatics algorithms such as Fastqc, Trimmomatic, Salmon, Samtools etc and Technologies such as Illumina, PacBio and Nanopore sequencing platforms.
 
-## Training 
-- **Molecular Diagnostics and Genomics in Breast Cancer**  
-    1st to 5th March 2021  
 
-    Trained in the various molecular methods that can be applied in the detection and treatment of breast cancer. Additionally, we trained on
