@@ -1,6 +1,7 @@
 
-![](https://avatars.githubusercontent.com/u/60787991?s=400&u=2989abec7f4ecd9fe511529f2c1f5a782431ab34&v=4)
-
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/60787991?s=400&u=2989abec7f4ecd9fe511529f2c1f5a782431ab34&v=4" alt="Photo" width="200" height="200" style="border-radius: 50%; border: 5px solid #555;">
+</p>
 
 **Bioinformatics** | **Machine learning** | **Deep learning**
 
