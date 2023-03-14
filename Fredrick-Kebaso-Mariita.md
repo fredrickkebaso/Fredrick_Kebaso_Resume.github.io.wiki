@@ -74,12 +74,19 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 - **10th November to 11th November 2020** - **Genome Editing Technologies in Kenya by National Biosafety Authority**  
     
     Trained on ethical issues around the use and application of Genetically Modified Organisms (GMO). 
-    Provided a forum for engaging stakeholders on strengthening Biosafety Systems towards commercialization of GMOs for economic development in Kenya.
+    Provided a forum for engaging stakeholders on strengthening Biosafety Systems towards commercialization of GMOs for economic development 
+     in Kenya.
 
-## Seminars 
-- **Next Generation Sequencing (NGS) Course by H3ABioNet**  
-    13th April to 17th June 2021  
-
-    The course enriched me with skills for NGS data analysis such as RNASeq, variant calling, Genome Assembly, Genome annotation, Chip Seq and General Bioinformatics algorithms such as Fastqc, Trimmomatic, Salmon, Samtools etc and Technologies such as Illumina, PacBio and Nanopore sequencing platforms.
+## Seminars
+ 
+- **13th April to 17th June 2021** - ** Next Generation Sequencing (NGS) Course** - **H3ABioNet**  
+     
+     The course enriched me with skills for NGS data analysis such as:
+     - RNA-Seq
+     - variant calling
+     - Genome Assembly
+     - Genome annotation
+     - Chip Seq 
+     - General Bioinformatics algorithms and Technologies such as Illumina, PacBio and Nanopore sequencing platforms.
 
 
