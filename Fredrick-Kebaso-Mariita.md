@@ -136,7 +136,15 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 
 ### Machine learning and Deep learning
  
-  - Currently using online resources to build skills in machine learning and deep learning.
+  - Currently using online resources to build skills in machine learning and deep learning such as: 
+
+       - Feature selection
+       - supervised learning
+       - Neural networks
+       - support vector machine
+       - Decision trees
+       - Use of Matlab to implement classification and clustering. 
+   
 
 ### Programming Skills:
 
