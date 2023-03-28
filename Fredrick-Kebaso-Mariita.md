@@ -147,16 +147,7 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
    - NGS Technologies 
    - RNASeq Analysis skills 
    - Variant Calling 
-   - Deep learning and Machine learning for proteins.
-
-### Machine learning and Deep learning skills
-
-   - Feature selection
-   - Supervised learning
-   - Neural networks
-   - Support vector machines
-   - Decision trees (Using Matlab to implement classification and clustering)
-   - Deep learning for proteins
+  
 
 ### Referees
    
