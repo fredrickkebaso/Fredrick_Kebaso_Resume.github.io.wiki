@@ -132,11 +132,15 @@ Worked under the Molecular Biology and Bioinformatics Unit to build an RNA-Seq a
 
 - **Bioinformatics Hub of Kenya Initiative (BHKI)** - A vivacious, well-coordinated and enthusiastic hub that networks Bioinformaticians in East Africa through training and collaborations. 
 
-## Relevant Skills 
+## Relevant Skills
+
+### Machine learning and Deep learning
+ 
+  - Currently using online resources to build skills in machine learning and deep learning.
 
 ### Programming Skills:
 
-   - Python programming 
+   - Python Programming 
    - Linux OS skills
    - R programming skills 
 
